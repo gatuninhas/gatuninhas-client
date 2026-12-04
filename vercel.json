@@ -1,8 +1,16 @@
 {
   "rewrites": [
     {
+      "source": "/new-user/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/recover-pwd/(.*)",
+      "destination": "/index.html"
+    },
+    {
       "source": "/(.*)",
-      "destination": "/"
+      "destination": "/index.html"
     }
   ]
 }
